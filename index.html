@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐐 The Goat Party - Ziegen sind die besten!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Comic Sans MS', 'Arial Black', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+            padding: 2rem 0;
+        }
+        
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            background: white;
+            border-radius: 20px;
+            padding: 3rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transform: rotate(-2deg);
+        }
+        
+        h1 {
+            font-size: 3rem;
+            color: #764ba2;
+            margin-bottom: 0.5rem;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .intro {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-top: 1rem;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .goat-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            transform: rotate(1deg);
+        }
+        
+        .goat-card:hover {
+            transform: rotate(-1deg) scale(1.05);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+        }
+        
+        .goat-card:nth-child(even) {
+            transform: rotate(-1.5deg);
+        }
+        
+        .goat-card:nth-child(even):hover {
+            transform: rotate(1.5deg) scale(1.05);
+        }
+        
+        .goat-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .goat-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .goat-info h3 {
+            color: #764ba2;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+        
+        .goat-info p {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .facts {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transform: rotate(-1deg);
+        }
+        
+        .facts h2 {
+            color: #764ba2;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        
+        .facts ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .facts li {
+            padding: 0.8rem 0;
+            border-bottom: 2px solid #f0f0f0;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+        
+        .facts li:last-child {
+            border-bottom: none;
+        }
+        
+        .facts li:before {
+            content: "🐐 ";
+            margin-right: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .quote {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin: 2rem 0;
+            font-size: 1.3rem;
+            font-style: italic;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: white;
+            font-size: 1.1rem;
+        }
+        
+        .cta {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            transition: background 0.3s ease, transform 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+        }
+        
+        .cta:hover {
+            background: #ff5252;
+            transform: scale(1.1);
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>🐐 THE GOAT PARTY 🐐</h1>
+            <p class="subtitle">Willkommen in der verrücktesten Ziegen-Community!</p>
+            <p class="intro">
+                Ziegen sind nicht nur süß, intelligent und witzig – sie sind die ROCKSTARS der Tierwelt! 
+                Diese Seite feiert die Großartigkeit unserer gehörnten Freunde.
+            </p>
+        </header>
+        
+        <div class="quote">
+            "Das Leben ist viel besser mit Ziegen in der Nähe!" 🐐
+        </div>
+        
+        <section class="facts">
+            <h2>Unglaubliche Ziegen-Fakten 🤯</h2>
+            <ul>
+                <li>Ziegen haben rechteckige Pupillen und können 340 Grad sehen – sie sind praktisch Überwachungskameras!</li>
+                <li>Sie können auf den Hinterbeinen stehen und sind sensationelle Springer – manche springen über 1,5 Meter hoch!</li>
+                <li>Ziegen haben ein erstaunliches Gedächtnis und erkennen bis zu 250 andere Ziegen und Menschen</li>
+                <li>Sie sind extrem neugierde und intelligent – manche Ziegen können sogar Türen öffnen!</li>
+                <li>Das Meckern ist ihre Geheimsprache – jede Ziege hat eine einzigartige Stimme</li>
+                <li>Ziegen können praktisch alles essen (aber sollten es nicht!) – sie sind die Staubsauger der Natur</li>
+                <li>Sie sind soziale Tiere und bilden tiefe Freundschaften – echte Teamplayer!</li>
+            </ul>
+        </section>
+        
+        <h2 style="text-align: center; color: white; font-size: 2rem; margin: 2rem 0;">
+            Unsere Ziegen-Helden 🌟
+        </h2>
+        
+        <div class="gallery">
+            <div class="goat-card">
+                <img src="https://images.pexels.com/photos/2317904/pexels-photo-2317904.jpeg?w=400" alt="Alpine Ziege">
+                <div class="goat-info">
+                    <h3>Alpine Power</h3>
+                    <p>Die majestätische Alpine-Ziege mit ihren eindrucksvollen Hörnern – ein echtes Supermodel!</p>
+                </div>
+            </div>
+            
+            <div class="goat-card">
+                <img src="https://images.pexels.com/photos/2607544/pexels-photo-2607544.jpeg?w=400" alt="Spielerische Ziege">
+                <div class="goat-info">
+                    <h3>Playmate Charlie</h3>
+                    <p>Immer bereit für Abenteuer und Quatsch – diese Ziege kennt keine Langeweile!</p>
+                </div>
+            </div>
+            
+            <div class="goat-card">
+                <img src="https://images.pexels.com/photos/2287856/pexels-photo-2287856.jpeg?w=400" alt="Fokussierte Ziege">
+                <div class="goat-info">
+                    <h3>Zen Master Zoe</h3>
+                    <p>Nachdenklich, weise und irgendwie sieht sie in dir hinein – eine echte Philosophin!</p>
+                </div>
+            </div>
+            
+            <div class="goat-card">
+                <img src="https://images.pexels.com/photos/3487994/pexels-photo-3487994.jpeg?w=400" alt="Baby Ziege">
+                <div class="goat-info">
+                    <h3>Baby Biscuit</h3>
+                    <p>Das süßeste Kitz auf dem Block – ein flauschiger Haufen Energie und Liebe!</p>
+                </div>
+            </div>
+            
+            <div class="goat-card">
+                <img src="https://images.pexels.com/photos/2007647/pexels-photo-2007647.jpeg?w=400" alt="Neugierige Ziege">
+                <div class="goat-info">
+                    <h3>Detective Dave</h3>
+                    <p>Dieser kleine Ermittler untersucht ALLES – nichts entgeht seinem scharfsinnigen Blick!</p>
+                </div>
+            </div>
+            
+            <div class="goat-card">
+                <img src="https://images.pexels.com/photos/2979552/pexels-photo-2979552.jpeg?w=400" alt="Königliche Ziege">
+                <div class="goat-info">
+                    <h3>Princess Pearl</h3>
+                    <p>Die Königin der Ziegen – elegant, würdevoll und absolut fabelhaft!</p>
+                </div>
+            </div>
+        </div>
+        
+        <section class="facts" style="background: linear-gradient(135deg, #fff5e1 0%, #ffe0b2 100%); transform: rotate(1deg);">
+            <h2 style="color: #ff6b6b;">Warum Ziegen die besten sind 💕</h2>
+            <ul style="padding: 1rem;">
+                <li>Sie sind natürliche Komiker – Ziegen machen ständig lustige Sachen!</li>
+                <li>Sie lieben Menschen und suchen echte Verbindung</li>
+                <li>Sie sind umweltfreundlich – perfekt für nachhaltiges Grasen</li>
+                <li>Jede Ziege hat eine eigene Persönlichkeit – sie sind nicht wie andere!</li>
+                <li>Sie sind therapeutisch – Ziegen-Therapie ist wissenschaftlich belegt</li>
+                <li>Sie sehen einfach unfassbar cool aus mit ihren Hörnern und Bärten</li>
+            </ul>
+        </section>
+        
+        <div class="quote" style="background: linear-gradient(135deg, #ff6b6b 0%, #ff8a80 100%);">
+            "Ziegen sind nicht nur Haustiere – sie sind LEBENSPHILOSOPHIEN!" 🐐✨
+        </div>
+        
+        <footer>
+            <p>🐐 Made with love for goats everywhere 🐐</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">© 2026 The Goat Party - Where Dreams Become Bleats</p>
+        </footer>
+    </main>
+</body>
+</html>
